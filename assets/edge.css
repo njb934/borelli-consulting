@@ -104,6 +104,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .news-grid.three .news-card{display:block}
 .news-grid.three .news-card+article{padding-left:22px}
 .news-grid.three .news-card img{height:auto;aspect-ratio:1.5;margin-bottom:18px}
+.news-grid.four{gap:22px 30px}   /* four-story issues (from #010): two rows of two */
+.news-grid.four .news-card:nth-child(odd){padding-left:0;border-left:0}
+.news-grid.four .news-card:nth-child(n+3){padding-top:22px;border-top:1px solid var(--line)}
 .news-card img{width:100%;height:160px;object-fit:cover;object-position:50% 50%}   /* image pack: subjects sit in the central 65% */
 .news-card h3{font:700 24px/1.07 var(--serif);letter-spacing:-.6px;margin-bottom:10px}
 .news-card h3 a{color:inherit;text-decoration:none}
